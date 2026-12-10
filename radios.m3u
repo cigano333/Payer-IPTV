@@ -270,14 +270,10 @@ https://streaming.exclusive.radio/er/taylorswifthits/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/35057368-c633-4c3b-ae39-41a46cd23707.jpg" group-title="Radio",The Weeknd - HITS
 https://streaming.exclusive.radio/er/theweekndhits/icecast.audio
 
-
-
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/78df16eb-7998-49e5-aed9-1bed50ea267a.png" group-title="Radio",Easy Instrumentals
 https://streaming.exclusive.radio/uber/easyinstrumentals/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/6b8adb31-5021-4e82-ad27-8f176caf9e91.jpg" group-title="Radio",Abba
 http://streaming.exclusive.radio/er/abba/icecast.audio
-#EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/d43615c7-e876-42ef-bd8a-a408059039e6.png" group-title="Radio",AI MUSIC RADIO - DONALD TRUMP
-https://drive.uber.radio/uber/aidonald/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/a7a81dd1-fdb2-441b-aabd-bfaacd611d94.png" group-title="Radio",Alt Rock
 https://drive.uber.radio/uber/rtwalt/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/bb2cdb60-0d19-4b86-9cd0-7677c656d07a.png" group-title="Radio",Al Jarreau
