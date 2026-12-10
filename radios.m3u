@@ -284,8 +284,6 @@ https://drive.uber.radio/uber/sportifybpm130/icecast.audio
 https://drive.uber.radio/uber/cmralabama/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/f045db74-8996-498a-a3a9-c0c677ece874.jpg" group-title="Radio",Adele
 https://streaming.exclusive.radio/er/adele/icecast.audio
-#EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/70c018e8-5324-443f-bad5-17fbd9135666.png" group-title="Radio",Sunanda Sharma
-https://drive.uber.radio/uber/bollywoodsunandasharma/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/6dae4965-500b-4a2a-b7fd-a114a1b284a7.jpg" group-title="Radio",Bon Jovi
 https://streaming.exclusive.radio/er/bonjovi/icecast.audio
 
