@@ -278,8 +278,6 @@ http://streaming.exclusive.radio/er/abba/icecast.audio
 https://drive.uber.radio/uber/rtwalt/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/bb2cdb60-0d19-4b86-9cd0-7677c656d07a.png" group-title="Radio",Al Jarreau
 https://drive.uber.radio/uber/jjraljarreau/icecast.audio
-#EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/c6aee946-2cdc-46f3-8696-3b132a167d17.png" group-title="Radio",Pure Workout 130 BPM
-https://drive.uber.radio/uber/sportifybpm130/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/52ddf955-862e-47b2-877d-c92150169970.png" group-title="Radio",Alabama
 https://drive.uber.radio/uber/cmralabama/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/f045db74-8996-498a-a3a9-c0c677ece874.jpg" group-title="Radio",Adele
