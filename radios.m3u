@@ -1,7 +1,7 @@
 
-#EXTM3U 
+#EXTM3U
 
-#EXTINF:-1 tvg-logo="http://asmiptv.free.fr/favicon.ico" group-title="Radio",Baraza Music 
+#EXTINF:-1 tvg-logo="http://asmiptv.free.fr/favicon.ico" group-title="Radio",Baraza Music
 https://rtmp.streams.ovh:1936/barazarelax/barazarelax/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://asmiptv.free.fr/favicon.ico" group-title="Radio",Baraza Relaxing TV
 https://rtmp.streams.ovh:1936/barazarelax/barazazararelax/barazarelax/playlist.m3u8
@@ -21,8 +21,6 @@ https://streaming.positivity.radio/pr/posibirdsong/icecast.audio
 https://streaming.positivity.radio/pr/bowls/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/105614e4-f852-42d8-ab77-7d10b03b46c7.png" group-title="Radio",Positively Calm
 https://streaming.positivity.radio/pr/calm/icecast.audio
-#EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/004676ee-47e8-42d7-a013-58314d4eb985.png" group-title="Radio",Positively Calm Kids
-https://streaming.positivity.radio/pr/calmkids/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/fe8a01b1-7510-4579-81bc-b081259245dc.png" group-title="Radio",Positively Cascade
 https://streaming.positivity.radio/pr/posicascade/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/845cdd4a-e5de-4b8b-84e1-71847a2b1212.png" group-title="Radio",Positively Chants
@@ -79,12 +77,8 @@ https://streaming.positivity.radio/pr/workoutrelax/icecast.audio
 https://streaming.positivity.radio/pr/rock/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/0f88e216-d1b8-4d00-93d2-86fec624bfb4.png" group-title="Radio",Positively Running
 https://streaming.positivity.radio/pr/running/icecast.audio
-#EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/ee7a91c9-47e7-4931-9bb3-d35e222c7d71.png" group-title="Radio",Positively Sleep Baby
-https://streaming.positivity.radio/pr/sleepbaby/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/3176fe92-b3c4-4c03-a69b-85712502e83c.png" group-title="Radio",Positively Sleep Classical
 https://streaming.positivity.radio/pr/sleepclassical/icecast.audio
-#EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/94d1af8b-a87c-49d3-96cd-a6727ac5eaed.png" group-title="Radio",Positively Sleep Kids
-https://streaming.positivity.radio/pr/sleepkids/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/cea14a8d-e13f-4370-9feb-77df48b3b3cc.png" group-title="Radio",Positively Sleep Max Richter
 https://streaming.positivity.radio/pr/maxrichter/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/908c3c4f-367a-4962-b9ea-8a2f458e80da.png" group-title="Radio",Positively Sleep Relax
@@ -131,7 +125,6 @@ https://streaming.positivity.radio/pr/posipeaceful/icecast.audio
 https://streaming.positivity.radio/pr/rejuvenate/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/240002ea-2a00-4f83-aa8e-01789fa230bd.png" group-title="Radio",Positively Uplifting 417Hz
 https://streaming.positivity.radio/pr/uplifting/icecast.audio
-//Greatest hits.
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/138850d4-1759-41d1-b5dc-01e14a617822.png" group-title="Radio",The 70's 80's & 90's
 https://drive.uber.radio/uber/ghr/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/8f02e070-20a5-4eea-8d4a-2338e9f190ba.png" group-title="Radio",2020's
@@ -145,7 +138,6 @@ https://drive.uber.radio/uber/boomerang1990s/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/40837613-bc69-4b20-9d24-111bc44044c0.png" group-title="Radio",1980's
 https://drive.uber.radio/uber/boomerang1980s/icecast.audio
 
-
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/43f85fea-7416-471e-80d3-7182924dbce7.png" group-title="Radio",Country
 https://drive.uber.radio/uber/starboxcountry/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/ff902cfd-0e64-4f71-b090-e5df675892fb.png" group-title="Radio",Disco
@@ -154,7 +146,6 @@ https://streaming.exclusive.radio/er/disco/icecast.audio
 https://drive.uber.radio/uber/starboxmotown/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/fedcb917-46f3-43eb-a5fc-a10d81a9248f.png" group-title="Radio",Soft Rock
 https://drive.uber.radio/uber/starboxsoftrock/icecast.audio
-//The Best Of You Radio.
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/5b6bd9ad-c854-4a86-81a5-6d925a610ed8.png" group-title="Radio",Blues
 https://drive.uber.radio/uber/starboxblues/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/407bff50-41d0-41c5-b2f8-f671c48db482.png" group-title="Radio",Christmas Pop
@@ -181,7 +172,6 @@ https://streaming.exclusive.radio/er/rocknrollparty/icecast.audio
 https://drive.uber.radio/uber/starboxsoul/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/2246fc5b-77cc-4a39-accf-da36aed57859.png" group-title="Radio",Todays Hits
 https://streaming.exclusive.radio/er/chart/icecast.audio
-//World Music Radio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/53f05ae5-1fff-488d-a565-4644c4e47251.png" group-title="Radio",Afrobeats
 https://streaming.exclusive.radio/er/afrobeats/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/f23b1bdf-1e89-4e36-9f7c-7754ce0b85b7.png" group-title="Radio",Bollywood
@@ -202,39 +192,8 @@ https://streaming.exclusive.radio/er/jpop/icecast.audio
 https://streaming.exclusive.radio/er/kpop/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/59a71104-b1ed-49de-b218-94de11b23fb3.png" group-title="Radio",Musique Francaise
 https://streaming.exclusive.radio/er/musiquefrancaise/icecast.audio
-//Taylor Swift Radio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/912eafc8-6659-4a5f-b09a-0a51ac1f7882.jpg" group-title="Radio",Taylor Swift
 https://streaming.exclusive.radio/er/taylorswift/icecast.audio
-//For Kids
-#EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/de3eea6a-65ea-4bba-9aa9-63bc1b1395eb.png" group-title="Radio",Dance Party
-https://drive.uber.radio/uber/forkidzdanceparty/icecast.audio
-#EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/076cbdc6-dd16-4670-b951-f7dc0829e101.png" group-title="Radio",Bathtime Fun
-https://drive.uber.radio/uber/forkidzbathtimefun/icecast.audio
-#EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/e2c80f9e-b422-444e-9494-442a368c02d0.png" group-title="Radio",Bedtime Stories
-https://drive.uber.radio/uber/forkidzbedtimestories/icecast.audio
-#EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/ff6e172d-33f3-4d10-afc6-511560755030.png" group-title="Radio",Calm
-https://drive.uber.radio/uber/forkidzcalm/icecast.audio
-#EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/aab7a70c-5820-44bf-b703-ee66bfc8c178.png" group-title="Radio",Classical
-https://drive.uber.radio/uber/forkidzclassical/icecast.audio
-#EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/608e35de-d0f3-45c8-87b6-069228f9c38a.png" group-title="Radio",Kidz Bop
-https://drive.uber.radio/uber/forkidzkidzbop/icecast.audio
-#EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/733a213f-3d1a-46cc-8d74-67a15161bde1.png" group-title="Radio",Lullabies
-https://drive.uber.radio/uber/forkidzlullabys/icecast.audio
-#EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/2ee3b425-643a-4ce9-b889-70d84ccd09f7.png" group-title="Radio",Movie Soundtracks
-https://drive.uber.radio/uber/forkidzmoviesoundtracks/icecast.audio
-#EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/69244c45-4ba7-490b-ab02-d98b58a9170e.png" group-title="Radio",Nursery Rhymes
-https://drive.uber.radio/uber/forkidznurseryrhymes/icecast.audio
-#EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/b5c698d3-9f0f-4dda-ae6a-fce2fe383936.png" group-title="Radio",Pinkfong
-https://drive.uber.radio/uber/forkidzpinkfong/icecast.audio
-#EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/dc86db87-68e6-4672-abdc-62fcae828439.png" group-title="Radio",Pop Kids
-https://drive.uber.radio/uber/forkidzpophits/icecast.audio
-#EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/ef984a5a-2cfa-4c08-b77f-eb18fbfad1f3.png" group-title="Radio",Sleep Kids
-https://drive.uber.radio/uber/forkidzsleep/icecast.audio
-#EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/db1df1d4-3e0e-44eb-9a01-24e70ec0ed8b.png" group-title="Radio",Toddler Tunes
-https://drive.uber.radio/uber/forkidztoddlertunes/icecast.audio
-#EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/a6c0ace4-c7c6-4724-b821-27b9dd21bc87.png" group-title="Radio",Wake & Shake
-https://drive.uber.radio/uber/forkidzwakeandshake/icecast.audio
-//The single artist stations
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/cabbb0a2-f8ca-4562-a5d8-265bec1b563f.jpg" group-title="Radio",ABBA - HITS
 https://streaming.exclusive.radio/er/abbahits/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/ffdf4422-4bf2-4782-a4a1-f53ea2a95f5b.jpg" group-title="Radio",Adele - HITS
@@ -284,7 +243,4 @@ https://drive.uber.radio/uber/cmralabama/icecast.audio
 https://streaming.exclusive.radio/er/adele/icecast.audio
 #EXTINF:-1 tvg-id="youradio" tvg-logo="https://manager.uber.radio/static/uploads/station/6dae4965-500b-4a2a-b7fd-a114a1b284a7.jpg" group-title="Radio",Bon Jovi
 https://streaming.exclusive.radio/er/bonjovi/icecast.audio
-
-
-
 
