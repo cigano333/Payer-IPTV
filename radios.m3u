@@ -1,6 +1,8 @@
 
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="http://147.93.53.181/public/musique/pochette-nonstop.jpg" group-title="Radio",TCAMELO Non-stop
+http://147.93.53.181/public/musique/toutes.m3u8
 #EXTINF:-1 tvg-logo="http://asmiptv.free.fr/favicon.ico" group-title="Radio",Baraza Music
 https://rtmp.streams.ovh:1936/barazarelax/barazarelax/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://asmiptv.free.fr/favicon.ico" group-title="Radio",Baraza Relaxing TV
